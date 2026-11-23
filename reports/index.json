@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261122-151100-6gim",
+      "title": "Neypá",
+      "commanders": [
+        "Neypá"
+      ],
+      "guild": {
+        "id": "39B7E489-AABA-4938-8651-3C8471A2C83D",
+        "name": "Archangels Haven",
+        "tag": "HALO"
+      },
+      "dateStart": "2026-11-22T23:11:00.000Z",
+      "dateEnd": "2026-11-23T00:27:37.461Z",
+      "dateLabel": "11/22/2026, 3:11:00 PM - 11/22/2026, 4:27:37 PM",
+      "url": "https://mrwalrus935.github.io/HALO-AxiBridge/?report=20261122-151100-6gim",
+      "publishedBy": "mrwalrus935",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 18,
+            "color": "#64748b"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 11,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 9,
+        "avgEnemySize": 17
+      }
+    },
+    {
       "id": "20261119-154305-bort",
       "title": "Apyen",
       "commanders": [
