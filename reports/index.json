@@ -5,9 +5,43 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.25.0"
+    "version": "3.35.0"
   },
   "entries": [
+    {
+      "id": "20261206-160312-1sk6",
+      "title": "Engineer Neypa",
+      "commanders": [
+        "Engineer Neypa"
+      ],
+      "guild": {
+        "id": "39B7E489-AABA-4938-8651-3C8471A2C83D",
+        "name": "Archangels Haven",
+        "tag": "HALO"
+      },
+      "dateStart": "2026-12-07T00:03:12.000Z",
+      "dateEnd": "2026-12-07T00:50:47.844Z",
+      "dateLabel": "12/6/2026, 4:03:12 PM - 12/6/2026, 4:50:47 PM",
+      "url": "https://mrwalrus935.github.io/HALO-AxiBridge/?report=20261206-160312-1sk6",
+      "publishedBy": "mrwalrus935",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 44,
+            "color": "#ffffff"
+          },
+          {
+            "name": "World vs World",
+            "value": 3,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 8,
+        "avgEnemySize": 28
+      }
+    },
     {
       "id": "20261205-145733-igp6",
       "title": "Engineer Neypa",
