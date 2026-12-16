@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261215-151921-gvmt",
+      "title": "Engineer Neypa",
+      "commanders": [
+        "Engineer Neypa"
+      ],
+      "guild": {
+        "id": "39B7E489-AABA-4938-8651-3C8471A2C83D",
+        "name": "Archangels Haven",
+        "tag": "HALO"
+      },
+      "dateStart": "2026-12-15T23:19:21.000Z",
+      "dateEnd": "2026-12-16T00:27:32.170Z",
+      "dateLabel": "12/15/2026, 3:19:21 PM - 12/15/2026, 4:27:32 PM",
+      "url": "https://mrwalrus935.github.io/HALO-AxiBridge/?report=20261215-151921-gvmt",
+      "publishedBy": "mrwalrus935",
+      "summary": {
+        "borderlandsPct": 0.7307692307692307,
+        "mapSlices": [
+          {
+            "name": "Red Borderlands",
+            "value": 19,
+            "color": "#ef4444"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 7,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 6,
+        "avgEnemySize": 25
+      }
+    },
+    {
       "id": "20261213-155615-uph5",
       "title": "Engineer Neypa",
       "commanders": [
